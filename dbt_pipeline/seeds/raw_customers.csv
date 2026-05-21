@@ -1,0 +1,8 @@
+customer_id,first_name,last_name,email,country
+101,John,Smith,john.smith@email.com,USA
+102,Jane,Doe,jane.doe@email.com,Canada
+103,Carlos,Rivera,carlos.r@email.com,USA
+104,Emily,Chen,emily.c@email.com,UK
+105,Marcus,Johnson,marcus.j@email.com,USA
+106,Sara,Patel,sara.p@email.com,Canada
+107,David,Kim,david.k@email.com,USA

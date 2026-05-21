@@ -1,0 +1,30 @@
+[0m08:23:35.175773 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D29BB4440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D2651B4D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D2AD1BB10>]}
+
+
+============================== 08:23:35.179618 | e3fbd2a8-723a-4ed6-a31e-3b5714021261 ==============================
+[0m08:23:35.179618 [info ] [MainThread]: Running with dbt=1.11.11
+[0m08:23:35.180182 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Computer\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init dbt_pipeline', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m08:23:35.192151 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Computer\.dbt
+[0m08:23:35.193318 [debug] [MainThread]: Starter project path: C:\Users\Computer\anaconda3\Lib\site-packages\dbt\include\starter_project
+[0m08:23:35.206203 [info ] [MainThread]: 
+Your new dbt project "dbt_pipeline" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m08:23:35.206680 [info ] [MainThread]: Setting up your profile.
+[0m08:23:55.488986 [info ] [MainThread]: Profile dbt_pipeline written to C:\Users\Computer\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m08:23:55.489691 [debug] [MainThread]: Command `dbt init` succeeded at 08:23:55.489593 after 20.39 seconds
+[0m08:23:55.489900 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D2AD67A80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D2A6A4170>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D2BEE89E0>]}
+[0m08:23:55.490116 [debug] [MainThread]: Flushing usage events
+[0m08:23:55.717532 [debug] [MainThread]: An error was encountered while trying to flush usage events
